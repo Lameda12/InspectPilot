@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0b0d;
+  --surface: #13151a;
+  --surface-raised: #1a1d24;
+  --border: #1e2228;
+  --text-primary: #f0f2f5;
+  --text-muted: #8b949e;
+  --accent: #2563eb;
+  --accent-muted: rgba(37,99,235,0.15);
+  --green: #16a34a;
+  --green-muted: rgba(22,163,74,0.15);
+  --yellow: #ca8a04;
+  --yellow-muted: rgba(202,138,4,0.15);
+  --red: #dc2626;
+  --red-muted: rgba(220,38,38,0.15);
+  --radius: 10px;
+  --radius-sm: 6px;
+  --font: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: inherit; }

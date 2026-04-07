@@ -1,0 +1,88 @@
+{
+  "mission_id": "mission_bridge_430",
+  "started_at": "2026-04-07T17:06:52.426517+00:00",
+  "waypoints": [
+    {
+      "zone_id": "abutment_north",
+      "lat": 44.649272,
+      "lon": -63.575023,
+      "alt_m": 29
+    },
+    {
+      "zone_id": "pier_east",
+      "lat": 44.648856,
+      "lon": -63.574639,
+      "alt_m": 28
+    },
+    {
+      "zone_id": "deck_south",
+      "lat": 44.648333,
+      "lon": -63.57518,
+      "alt_m": 27
+    },
+    {
+      "zone_id": "expansion_joint_2",
+      "lat": 44.648612,
+      "lon": -63.575454,
+      "alt_m": 25
+    },
+    {
+      "zone_id": "abutment_south",
+      "lat": 44.648215,
+      "lon": -63.575158,
+      "alt_m": 25
+    },
+    {
+      "zone_id": "expansion_joint_1",
+      "lat": 44.649084,
+      "lon": -63.574948,
+      "alt_m": 29
+    }
+  ],
+  "telemetry": [
+    {
+      "t_sec": 9,
+      "battery_pct": 97,
+      "speed_mps": 5.1
+    },
+    {
+      "t_sec": 19,
+      "battery_pct": 93,
+      "speed_mps": 4.9
+    },
+    {
+      "t_sec": 31,
+      "battery_pct": 90,
+      "speed_mps": 4.6
+    },
+    {
+      "t_sec": 42,
+      "battery_pct": 86,
+      "speed_mps": 4.5
+    },
+    {
+      "t_sec": 51,
+      "battery_pct": 82,
+      "speed_mps": 4.6
+    },
+    {
+      "t_sec": 63,
+      "battery_pct": 77,
+      "speed_mps": 3.9
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "B-001",
+      "zone_id": "expansion_joint_1",
+      "severity": "medium",
+      "label": "spalling"
+    },
+    {
+      "id": "B-002",
+      "zone_id": "pier_east",
+      "severity": "medium",
+      "label": "spalling"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "mission_id": "mission_roof_186",
+  "started_at": "2026-04-07T17:06:52.534205+00:00",
+  "waypoints": [
+    {
+      "zone_id": "east_edge",
+      "lat": 37.421844,
+      "lon": -122.083654,
+      "alt_m": 24
+    },
+    {
+      "zone_id": "north_edge",
+      "lat": 37.422254,
+      "lon": -122.083991,
+      "alt_m": 22
+    },
+    {
+      "zone_id": "center",
+      "lat": 37.421786,
+      "lon": -122.083888,
+      "alt_m": 22
+    },
+    {
+      "zone_id": "northwest_corner",
+      "lat": 37.422227,
+      "lon": -122.084275,
+      "alt_m": 26
+    },
+    {
+      "zone_id": "west_edge",
+      "lat": 37.421942,
+      "lon": -122.084255,
+      "alt_m": 24
+    },
+    {
+      "zone_id": "south_edge",
+      "lat": 37.421653,
+      "lon": -122.084072,
+      "alt_m": 22
+    }
+  ],
+  "telemetry": [
+    {
+      "t_sec": 8,
+      "battery_pct": 95,
+      "speed_mps": 5.1
+    },
+    {
+      "t_sec": 16,
+      "battery_pct": 90,
+      "speed_mps": 5.1
+    },
+    {
+      "t_sec": 28,
+      "battery_pct": 87,
+      "speed_mps": 4.4
+    },
+    {
+      "t_sec": 40,
+      "battery_pct": 83,
+      "speed_mps": 5.1
+    },
+    {
+      "t_sec": 51,
+      "battery_pct": 80,
+      "speed_mps": 4.7
+    },
+    {
+      "t_sec": 60,
+      "battery_pct": 76,
+      "speed_mps": 4.5
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "A-001",
+      "zone_id": "south_edge",
+      "severity": "medium",
+      "label": "debris_accumulation"
+    },
+    {
+      "id": "A-002",
+      "zone_id": "south_edge",
+      "severity": "high",
+      "label": "membrane_blister"
+    },
+    {
+      "id": "A-003",
+      "zone_id": "center",
+      "severity": "high",
+      "label": "debris_accumulation"
+    }
+  ]
+}

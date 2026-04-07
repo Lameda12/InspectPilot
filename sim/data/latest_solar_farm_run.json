@@ -1,0 +1,141 @@
+{
+  "mission_id": "mission_solar_635",
+  "started_at": "2026-04-07T17:06:52.481069+00:00",
+  "waypoints": [
+    {
+      "zone_id": "row_A_panel_1",
+      "lat": 35.676534,
+      "lon": -105.957267,
+      "alt_m": 9
+    },
+    {
+      "zone_id": "row_B_panel_4",
+      "lat": 35.676022,
+      "lon": -105.955084,
+      "alt_m": 12
+    },
+    {
+      "zone_id": "row_C_panel_1",
+      "lat": 35.675593,
+      "lon": -105.956932,
+      "alt_m": 9
+    },
+    {
+      "zone_id": "row_C_panel_2",
+      "lat": 35.675728,
+      "lon": -105.956438,
+      "alt_m": 11
+    },
+    {
+      "zone_id": "row_B_panel_1",
+      "lat": 35.676291,
+      "lon": -105.957383,
+      "alt_m": 10
+    },
+    {
+      "zone_id": "row_A_panel_4",
+      "lat": 35.676812,
+      "lon": -105.955549,
+      "alt_m": 10
+    },
+    {
+      "zone_id": "row_C_panel_4",
+      "lat": 35.675526,
+      "lon": -105.955081,
+      "alt_m": 11
+    },
+    {
+      "zone_id": "row_A_panel_3",
+      "lat": 35.676735,
+      "lon": -105.955999,
+      "alt_m": 10
+    },
+    {
+      "zone_id": "row_C_panel_3",
+      "lat": 35.675573,
+      "lon": -105.956022,
+      "alt_m": 10
+    },
+    {
+      "zone_id": "row_B_panel_2",
+      "lat": 35.675948,
+      "lon": -105.956728,
+      "alt_m": 9
+    },
+    {
+      "zone_id": "row_A_panel_2",
+      "lat": 35.676864,
+      "lon": -105.956556,
+      "alt_m": 8
+    },
+    {
+      "zone_id": "row_B_panel_3",
+      "lat": 35.676328,
+      "lon": -105.955777,
+      "alt_m": 12
+    }
+  ],
+  "telemetry": [
+    {
+      "t_sec": 14,
+      "battery_pct": 96,
+      "speed_mps": 5.9
+    },
+    {
+      "t_sec": 26,
+      "battery_pct": 92,
+      "speed_mps": 5.7
+    },
+    {
+      "t_sec": 34,
+      "battery_pct": 87,
+      "speed_mps": 5.2
+    },
+    {
+      "t_sec": 47,
+      "battery_pct": 83,
+      "speed_mps": 6.2
+    },
+    {
+      "t_sec": 57,
+      "battery_pct": 78,
+      "speed_mps": 6.0
+    },
+    {
+      "t_sec": 69,
+      "battery_pct": 73,
+      "speed_mps": 5.5
+    },
+    {
+      "t_sec": 82,
+      "battery_pct": 69,
+      "speed_mps": 5.1
+    },
+    {
+      "t_sec": 91,
+      "battery_pct": 64,
+      "speed_mps": 5.8
+    },
+    {
+      "t_sec": 103,
+      "battery_pct": 59,
+      "speed_mps": 5.7
+    },
+    {
+      "t_sec": 113,
+      "battery_pct": 56,
+      "speed_mps": 5.8
+    },
+    {
+      "t_sec": 127,
+      "battery_pct": 53,
+      "speed_mps": 5.0
+    },
+    {
+      "t_sec": 140,
+      "battery_pct": 50,
+      "speed_mps": 5.1
+    }
+  ],
+  "anomalies": []
+}

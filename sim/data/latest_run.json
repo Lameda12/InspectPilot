@@ -1,0 +1,60 @@
+{
+  "mission_id": "mission_roof_001",
+  "started_at": "2026-04-07T16:50:05.868970+00:00",
+  "waypoints": [
+    {
+      "zone_id": "north_edge",
+      "lat": 37.4219,
+      "lon": -122.084,
+      "alt_m": 24
+    },
+    {
+      "zone_id": "east_edge",
+      "lat": 37.4221,
+      "lon": -122.0838,
+      "alt_m": 24
+    },
+    {
+      "zone_id": "south_edge",
+      "lat": 37.4218,
+      "lon": -122.0836,
+      "alt_m": 24
+    },
+    {
+      "zone_id": "west_edge",
+      "lat": 37.4217,
+      "lon": -122.0839,
+      "alt_m": 24
+    }
+  ],
+  "telemetry": [
+    {
+      "t_sec": 0,
+      "battery_pct": 100,
+      "speed_mps": 0.0
+    },
+    {
+      "t_sec": 12,
+      "battery_pct": 96,
+      "speed_mps": 4.3
+    },
+    {
+      "t_sec": 25,
+      "battery_pct": 91,
+      "speed_mps": 4.8
+    },
+    {
+      "t_sec": 38,
+      "battery_pct": 87,
+      "speed_mps": 4.1
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "A-001",
+      "zone_id": "east_edge",
+      "severity": "medium",
+      "label": "surface_crack"
+    }
+  ]
+}
