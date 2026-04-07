@@ -1,3 +1,5 @@
+"use client";
+
 const FORM_URL = "#"; // Replace with Google Form URL when available
 
 export function ComingSoonSection() {
