@@ -1,11 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg: #0a0b0d;
-  --surface: #13151a;
-  --surface-raised: #1a1d24;
+  --bg: #000000;
+  --surface: #0d1117;
+  --surface-raised: #161b22;
   --border: #1e2228;
-  --text-primary: #f0f2f5;
+  --text-primary: #ffffff;
   --text-muted: #8b949e;
   --accent: #2563eb;
   --accent-muted: rgba(37,99,235,0.15);
@@ -17,7 +19,7 @@
   --red-muted: rgba(220,38,38,0.15);
   --radius: 10px;
   --radius-sm: 6px;
-  --font: system-ui, -apple-system, sans-serif;
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 body {
@@ -28,5 +30,6 @@ body {
   min-height: 100vh;
 }
 
+html { scroll-behavior: smooth; }
 a { color: inherit; text-decoration: none; }
 button { cursor: pointer; font-family: inherit; }
