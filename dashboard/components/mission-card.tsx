@@ -56,21 +56,46 @@ export async function MissionCard({ profile, lastRun }: MissionCardProps) {
   return (
     <div
       style={{
+        width: 300,
         background: "var(--surface)",
         border: "1px solid var(--border)",
         borderRadius: "var(--radius)",
-        padding: 24,
-        width: 300,
+        overflow: "hidden",
         display: "flex",
         flexDirection: "column",
-        gap: 16,
       }}
     >
-      <ProfileIcon icon={meta.icon} />
-      <h2 style={{ fontSize: 20, fontWeight: 700, color: "var(--text-primary)" }}>{meta.label}</h2>
-      <p style={{ fontSize: 14, color: "var(--text-muted)", margin: 0 }}>{meta.description}</p>
-      <p style={{ fontSize: 12, color: "var(--text-muted)", margin: 0 }}>{lastRunText}</p>
-      <form action={action}>
+      <div
+        style={{
+          height: 160,
+          background: "#111",
+          position: "relative",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+        }}
+      >
+        <ProfileIcon icon={meta.icon} />
+        <span
+          style={{
+            position: "absolute",
+            bottom: 10,
+            left: 12,
+            fontSize: 9,
+            color: "var(--text-muted)",
+            textTransform: "uppercase",
+            letterSpacing: "0.08em",
+          }}
+        >
+          {meta.label}
+        </span>
+      </div>
+
+      <div style={{ padding: 20, display: "flex", flexDirection: "column", gap: 12 }}>
+        <h2 style={{ fontSize: 18, fontWeight: 700, color: "var(--text-primary)", margin: 0 }}>{meta.label}</h2>
+        <p style={{ fontSize: 13, color: "var(--text-muted)", margin: 0 }}>{meta.description}</p>
+        <p style={{ fontSize: 11, color: "var(--text-muted)", opacity: 0.6, margin: 0 }}>{lastRunText}</p>
+        <form action={action}>
         <button
           type="submit"
           style={{
@@ -79,14 +104,16 @@ export async function MissionCard({ profile, lastRun }: MissionCardProps) {
             color: "#fff",
             border: "none",
             borderRadius: "var(--radius-sm)",
-            padding: "10px 0",
-            fontSize: 14,
-            fontWeight: 600,
+            padding: "12px 0",
+            fontSize: 13,
+            fontWeight: 700,
+            letterSpacing: "0.06em",
           }}
         >
-          Run Inspection →
+          RUN INSPECTION →
         </button>
-      </form>
+        </form>
+      </div>
     </div>
   );
 }
